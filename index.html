@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loss 'n War</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="app-container">
+        </div>
+
+    <nav id="main-nav" class="hidden">
+        <div class="nav-links">
+            <button onclick="changeView('mensagens')">Mensagens</button>
+            <button onclick="changeView('tecnologia')">Tecnologia</button>
+            <button onclick="changeView('recursos')">Recursos</button>
+            <button onclick="changeView('administrar')">Administrar</button>
+            <button onclick="changeView('notas')">Notas</button>
+        </div>
+    </nav>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
