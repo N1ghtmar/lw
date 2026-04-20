@@ -1,0 +1,11 @@
+Id,Name,Color,Cells,Expansionism,Type,Area km2,Population,Namesbase,Emblems Shape,Origins
+9,Romian,#fccde5,467,2.1,Generic,1626048,5111679,Roman,roman,""
+5,Luari,#fdb462,291,2,Generic,988544,4060413,French,oldFrench,""
+8,Slovan,#b3de69,311,1.5,Generic,1049040,3646961,Ruthenian,round,""
+4,Koryo,#80b1d3,254,1.6,Generic,861072,3221009,Korean,round,""
+7,Elladan,#bc80bd,263,1.6,Lake,837584,2713672,Greek,boeotian,""
+6,Tallian,#c6b9c1,229,1.2,Generic,787232,2562984,Italian,horsehead2,""
+1,Inqan,#fb8072,80,1.5,Generic,237040,1150194,Quechua,square,""
+2,Angshire,#dababf,22,1.4,Generic,55536,220583,English,heater,""
+3,Eurabic,#ccebc5,24,2.5,Nomadic,96000,98800,Arabic,round,""
+0,Wildlands,,82,,,255648,83556,English,round,""
